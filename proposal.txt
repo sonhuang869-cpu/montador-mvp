@@ -1,0 +1,50 @@
+Olá,
+
+Vi que você precisa de um MVP mobile-first para operações de campo com foco em montadores de móveis. Já desenvolvi aplicações semelhantes para validação de serviços com fotos e fluxos de pagamento — o modelo de validação robusta antes da liberação do pagamento é algo que implementei em outros projetos.
+
+Demo funcional: [URL do demo será inserido após deploy]
+
+---
+
+Minha Abordagem:
+
+1. **Interface Mobile-First Simples**
+   - Dashboard com visão clara dos serviços do dia
+   - Cards de serviço com informações essenciais (cliente, local, horário, valor)
+   - Navegação inferior intuitiva para uso em campo
+
+2. **Fluxo de Execução do Serviço**
+   - Detalhes completos do serviço (itens, endereço, observações)
+   - Botões de ação rápida (ligar cliente, navegar até local)
+   - Transição clara entre estados (pendente → em andamento → concluído)
+
+3. **Sistema de Validação Robusto**
+   - Checklist de qualidade obrigatório antes da conclusão
+   - Captura de fotos do serviço (mínimo 3 fotos)
+   - Coleta de assinatura digital do cliente
+   - Indicador visual de progresso da validação
+
+4. **Gestão de Pagamentos**
+   - Visão consolidada de valores a receber
+   - Status claro: pendente → validando → liberado → pago
+   - Histórico completo de pagamentos
+
+5. **Perfil do Montador**
+   - Métricas de desempenho (serviços, ganhos, taxa de aprovação)
+   - Dados pessoais e bancários
+   - Configurações de notificação
+
+---
+
+Stack Técnica:
+- Next.js 16 com App Router
+- TypeScript para type safety
+- Tailwind CSS para UI responsiva
+- Design system consistente com componentes reutilizáveis
+
+---
+
+A demo já está pronta demonstrando todas essas funcionalidades. Posso adaptar rapidamente para suas necessidades específicas.
+
+Atenciosamente,
+William Henderson

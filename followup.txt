@@ -1,0 +1,3 @@
+Olá,
+
+Enquanto desenvolvia a demo, criei um componente de validação com checklist + fotos + assinatura que reduz drasticamente chargebacks — se quiser, posso mostrar como funciona em detalhe.
